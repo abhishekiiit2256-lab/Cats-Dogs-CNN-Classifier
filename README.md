@@ -16,5 +16,9 @@ Features
 --->CNN model training
 --->Binary classification
 --->Prediction on new images
+
+Trained Model
+The trained .keras model file is not included in this repository due to GitHub file size limitations. Running the notebook will regenerate the model.
+
 Author
 Abhishek
